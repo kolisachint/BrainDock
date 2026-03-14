@@ -1,0 +1,16 @@
+{
+  "name": "braindock",
+  "private": true,
+  "version": "0.1.0",
+  "description": "BrainDock monorepo – local-first second-brain for Obsidian + Apple Reminders",
+  "workspaces": [
+    "apps/obsidian-plugin",
+    "packages/shared-models"
+  ],
+  "scripts": {
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "braindock",
+  "name": "BrainDock",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Local-first second-brain assistant connecting Obsidian and Apple Reminders.",
+  "author": "BrainDock",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

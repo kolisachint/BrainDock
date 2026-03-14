@@ -1,0 +1,33 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.js.map
+.pnpm-store/
+
+# Obsidian plugin build output
+apps/obsidian-plugin/main.js
+apps/obsidian-plugin/styles.css
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.env
+*.egg-info/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# uv
+.python-version
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp

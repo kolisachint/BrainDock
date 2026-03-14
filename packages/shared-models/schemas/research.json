@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "braindock/research",
+  "title": "Research",
+  "description": "A BrainDock Research note – collected findings, experiments, and open questions on a topic.",
+  "type": "object",
+  "required": ["brain_id", "type", "title", "status", "source", "sync_state"],
+  "properties": {
+    "brain_id":     { "type": "string" },
+    "type":         { "type": "string", "const": "research" },
+    "title":        { "type": "string" },
+    "status":       { "type": "string", "enum": ["pending", "active", "done", "stale"] },
+    "source":       { "type": "string", "enum": ["reminders", "obsidian", "ai_capture"] },
+    "note_path":    { "type": "string" },
+    "reminder_id":  { "type": "string" },
+    "due_at":       { "type": "string", "format": "date-time" },
+    "tags":         { "type": "array", "items": { "type": "string" } },
+    "links":        { "type": "array", "items": { "type": "string" } },
+    "last_touched": { "type": "string", "format": "date-time" },
+    "sync_state":   { "type": "string", "enum": ["unsynced", "synced", "conflict"] },
+    "topics":           { "type": "array", "items": { "type": "string" } },
+    "summary":          { "type": "string" },
+    "linked_ideas":     { "type": "array", "items": { "type": "string" } },
+    "linked_projects":  { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "braindock/idea",
+  "title": "Idea",
+  "description": "A BrainDock Idea – a raw insight or hypothesis worth developing.",
+  "type": "object",
+  "required": ["brain_id", "type", "title", "status", "source", "sync_state"],
+  "properties": {
+    "brain_id":       { "type": "string", "description": "Unique BrainDock identifier, e.g. bd_2026_1001" },
+    "type":           { "type": "string", "const": "idea" },
+    "title":          { "type": "string" },
+    "status":         { "type": "string", "enum": ["pending", "active", "done", "stale"] },
+    "source":         { "type": "string", "enum": ["reminders", "obsidian", "ai_capture"] },
+    "list_name":      { "type": "string", "enum": ["Goals", "Bucket List", "Everyday"] },
+    "note_path":      { "type": "string" },
+    "reminder_id":    { "type": "string" },
+    "due_at":         { "type": "string", "format": "date-time" },
+    "tags":           { "type": "array", "items": { "type": "string" } },
+    "links":          { "type": "array", "items": { "type": "string" } },
+    "last_touched":   { "type": "string", "format": "date-time" },
+    "sync_state":     { "type": "string", "enum": ["unsynced", "synced", "conflict"] },
+    "linked_projects":  { "type": "array", "items": { "type": "string" } },
+    "linked_research":  { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

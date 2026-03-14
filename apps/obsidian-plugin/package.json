@@ -1,0 +1,21 @@
+{
+  "name": "braindock-obsidian-plugin",
+  "version": "0.1.0",
+  "description": "BrainDock Obsidian plugin",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --platform=node --external:obsidian --outfile=main.js",
+    "dev": "esbuild src/main.ts --bundle --platform=node --external:obsidian --outfile=main.js --watch",
+    "lint": "tsc --noEmit",
+    "test": "echo 'No plugin tests yet'"
+  },
+  "dependencies": {
+    "braindock-shared-models": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.4.0"
+  }
+}
